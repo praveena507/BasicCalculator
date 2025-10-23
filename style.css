@@ -1,0 +1,238 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center the calculator on the page with a gradient background */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e1e2e4, #efedf1);
+    padding: 20px;
+}
+
+/* Main calculator container styling */
+.calculator {
+    background-color: #2c2c2c;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 350px;
+    overflow: hidden;
+}
+
+/* Display section styling */
+.display {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 30px 20px;
+    text-align: right;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative; /* For positioning the memory indicator */
+}
+
+/* Memory indicator (hidden by default) */
+.memory-indicator {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color: #ff9500;
+    font-size: 1rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+/* Show memory indicator when active */
+.memory-indicator.active {
+    opacity: 1;
+}
+
+/* Previous operand styling (lighter color for less emphasis) */
+.previous-operand {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.2rem;
+    min-height: 24px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 10px;
+}
+
+/* Current operand styling (larger, more prominent) */
+.current-operand {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 300;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Advanced panel (hidden by default) */
+.advanced-panel {
+    background-color: #3a3a3a;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+/* Expanded state for advanced panel */
+.advanced-panel.expanded {
+    max-height: 200px;
+}
+
+/* Grid layout for advanced buttons */
+.advanced-buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    padding: 10px;
+}
+
+/* Toggle button for advanced functions */
+.toggle-advanced {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #4a4a4a;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-bottom: 1px solid #5a5a5a;
+}
+
+/* Hover effect for toggle button */
+.toggle-advanced:hover {
+    background-color: #5a5a5a;
+}
+
+/* Arrow icon for toggle button */
+.toggle-advanced .arrow {
+    transition: transform 0.3s;
+}
+
+/* Rotate arrow when expanded */
+.toggle-advanced.expanded .arrow {
+    transform: rotate(180deg);
+}
+
+/* Main calculator buttons grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background-color: #3c3c3c;
+}
+
+/* Base button styling */
+button {
+    border: none;
+    background-color: #4a4a4a;
+    color: white;
+    font-size: 1.3rem;
+    padding: 18px 0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Button hover state */
+button:hover {
+    background-color: #5a5a5a;
+}
+
+/* Button active/pressed state */
+button:active {
+    background-color: #6a6a6a;
+}
+
+/* Operator buttons (orange theme) */
+.operator {
+    background-color: #ff9500;
+}
+
+.operator:hover {
+    background-color: #ffaa33;
+}
+
+.operator:active {
+    background-color: #ffbb55;
+}
+
+/* Equals button (spans full width) */
+.equals {
+    background-color: #ff9500;
+    grid-column: span 4;
+}
+
+/* Clear and backspace buttons (light gray theme) */
+.clear, .backspace {
+    background-color: #a6a6a6;
+    color: #1a1a1a;
+}
+
+.clear:hover, .backspace:hover {
+    background-color: #b6b6b6;
+}
+
+.clear:active, .backspace:active {
+    background-color: #c6c6c6;
+}
+
+/* Parenthesis buttons */
+.parenthesis {
+    background-color: #5a5a5a;
+}
+
+.parenthesis:hover {
+    background-color: #6a6a6a;
+}
+
+.parenthesis:active {
+    background-color: #7a7a7a;
+}
+
+/* Advanced function and memory buttons */
+.function, .memory {
+    background-color: #3a3a3a;
+    font-size: 1rem;
+}
+
+.function:hover, .memory:hover {
+    background-color: #4a4a4a;
+}
+
+.function:active, .memory:active {
+    background-color: #5a5a5a;
+}
+
+/* Zero button spans two columns */
+.zero {
+    grid-column: span 2;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    button {
+        padding: 15px 0;
+        font-size: 1.2rem;
+    }
+    
+    .function, .memory {
+        font-size: 0.9rem;
+    }
+    
+    .advanced-buttons {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

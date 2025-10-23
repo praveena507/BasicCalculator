@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main calculator container -->
+    <div class="calculator">
+        <!-- Display section showing current and previous calculations -->
+        <div class="display">
+            <!-- Memory indicator (shows when memory has a value) -->
+            <div class="memory-indicator" id="memoryIndicator">M</div>
+            <!-- Previous operand/expression display -->
+            <div class="previous-operand"></div>
+            <!-- Current operand display -->
+            <div class="current-operand">0</div>
+        </div>
+        
+        <!-- Advanced functions panel (hidden by default) -->
+        <div class="advanced-panel" id="advancedPanel">
+            <div class="advanced-buttons">
+                <!-- Memory function buttons -->
+                <button class="memory mc">MC</button>
+                <button class="memory mr">MR</button>
+                <button class="memory m-plus">M+</button>
+                <button class="memory m-minus">M-</button>
+                <button class="memory ms">MS</button>
+                
+                <!-- Advanced math function buttons -->
+                <button class="function">√</button>
+                <button class="function">x²</button>
+                <button class="function">1/x</button>
+                <button class="function">±</button>
+            </div>
+        </div>
+        
+        <!-- Toggle button to show/hide advanced functions -->
+        <div class="toggle-advanced" id="toggleAdvanced">
+            <span>Advanced Functions</span>
+            <div class="arrow">▼</div>
+        </div>
+        
+        <!-- Main calculator buttons in the requested layout -->
+        <div class="buttons">
+            <!-- First Row: C, (, ), % -->
+            <button class="clear">C</button>
+            <button class="parenthesis">(</button>
+            <button class="parenthesis">)</button>
+            <button class="operator">%</button>
+            
+            <!-- Second Row: 7, 8, 9, / -->
+            <button class="number">7</button>
+            <button class="number">8</button>
+            <button class="number">9</button>
+            <button class="operator">÷</button>
+            
+            <!-- Third Row: 4, 5, 6, x -->
+            <button class="number">4</button>
+            <button class="number">5</button>
+            <button class="number">6</button>
+            <button class="operator">×</button>
+            
+            <!-- Fourth Row: 1, 2, 3, - -->
+            <button class="number">1</button>
+            <button class="number">2</button>
+            <button class="number">3</button>
+            <button class="operator">-</button>
+            
+            <!-- Fifth Row: 0, ., ⌫, + -->
+            <button class="number zero">0</button>
+            <button class="number">.</button>
+            <button class="backspace">⌫</button>
+            <button class="operator">+</button>
+            
+            <!-- Sixth Row: = (spans full width) -->
+            <button class="equals">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

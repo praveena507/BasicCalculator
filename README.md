@@ -1,44 +1,109 @@
-# BasicCalculator with Advanced Functions
+# Basic Calculator
 
-This is a modern, responsive web-based calculator providing standard arithmetic operations along with useful advanced features like square root, percentage, and memory functions. The advanced options are kept hidden to maintain a clean interface and are revealed upon clicking a dedicated icon.
+A simple and responsive **Basic Calculator** built using **HTML, CSS, and JavaScript**.  
+This project performs all standard arithmetic operations and includes **advanced features** like **square root**, **percentage**, and **memory functions (M+, M-, MR, MC)**.  
 
-# Features
-Core Arithmetic
-Addition
-Subtraction
-Multiplication
-Division
+The advanced features can be accessed by clicking the **"Advanced Options"** icon on the calculator.
 
-# Advanced Options
-Square Root
-Percentage 
-calculationsMemory Functions:
-M+: Adds the current display value to the memory.
-M-: Subtracts the current display value from the memory.
-MR (Memory Recall): Displays the value stored in memory.
-MC (Memory Clear): Clears the memory (sets it to zero).
+---
+
+## Features
+
+### Basic Operations
+- Addition (+)
+- Subtraction (−)
+- Multiplication (×)
+- Division (÷)
+- Clear (C) and Delete (⌫)
+
+### Advanced Operations
+- **Square Root (√x):** Calculates the square root of the current value.
+- **Percentage (%):** Converts a number to its percentage equivalent.
+- **Memory Functions:**
+  - **M+** → Add current value to memory.
+  - **M−** → Subtract current value from memory.
+  - **MR** → Recall memory value.
+  - **MC** → Clear memory value.
+
+### UI & UX Enhancements
+- Clean and modern user interface.
+- Responsive layout — works well on both desktop and mobile.
+- **"Advanced Options" icon** to toggle extra features for a neat layout.
+- Smooth button hover effects and visual feedback on clicks.
+
+---
+
+## Technologies Used
+
+| Technology | Purpose |
+|-------------|----------|
+| **HTML** | Structure of the calculator layout |
+| **CSS** | Styling, responsiveness, and button effects |
+| **JavaScript** | Logic for arithmetic, advanced functions, and memory storage |
+
+---
+
+## How It Works
+
+1. **User Input:** Click buttons or type numbers to enter input.
+2. **Basic Mode:** Perform standard arithmetic operations.
+3. **Advanced Mode:**  
+   Click the **"Advanced Options"** icon to show or hide:
+   - Square root, percentage, and memory buttons.
+4. **Memory Feature:**  
+   - Use **M+** to store values, **M−** to decrease, and **MR** to recall them anytime.
+
+--
+## How to Run the Project
+
+### Option 1: Run Locally
+
+1. **Clone or Download** the repository:
+   git clone https://github.com/praveena507/BasicCalculator.git
+   
+2.Open the project folder:
+   cd BasicCalculator
  
-# Technologies Used
-The project is built entirely using standard web technologies:
-HTML: Provides the structural markup for the calculator interface and buttons.
-CSS: Handles the styling, responsive layout, and visual presentation.
-JavaScript: Implements the core calculation logic, controls the display, and manages the state for memory functions and feature toggling.
+3.Open index.html in any modern web browser (Chrome, Edge, Firefox, etc.)
+   You can double-click the file
+Or run one of the following commands:
 
-# How to Use
-# 1. Quick Preview (Recommended)
-You can instantly preview and interact with the project directly in your browser without cloning or downloading. This is great for a quick demonstration!
-Simply take your GitHub repository URL and change github.com to githubbox.com:
-Original GitHub URL:https://**github.com**/praveena507/basiccalculator
-Quick Preview URL:https://**githubbox.com**/praveena507/basiccalculator
+For Windows (PowerShell):
+start index.html
 
-# 2. Local Setup
-->Clone the repository to your local machine:
-->git clone [https://github.com/](https://github.com/)praveena507/basiccalculator.git
 
-->Navigate to the project directory:
-cd basiccalculator
-->Open index.html in your favorite web browser.
+For macOS:
+open index.html
 
-# Functionality Notes
-Use the standard numerical and arithmetic buttons for basic calculations.
-Click the Advanced Options icon to reveal the Square Root, Percentage, and Memory buttons.
+--
+### Option 2: Run Using GitHubBox (Online Preview)
+
+You can instantly preview and test your calculator online without any installation.
+
+Open your GitHub repository link, for example:
+https://github.com/prraveena507/BasicCalculator
+
+
+Replace github.com with githubbox.com in the URL:
+https://githubbox.com/praveena507/BasicCalculator
+
+
+Press Enter — this will open your project in a live online environment (like VS Code + Live Server).
+
+Example:
+GitHub URL:   https://github.com/praveena507/BasicCalculator
+GitHubBox:    https://githubbox.com/praveena507/BasicCalculator
+
+--
+
+## Project Preview
+
+Here’s a quick look at the calculator interface:
+<p align="center">
+  <img src="https://github.com/praveena507/BasicCalculator/blob/main/assets/preview1.png" alt="Basic Mode" width="45%" />
+  <img src="https://github.com/praveena507/BasicCalculator/blob/main/assets/preview2.png" alt="Advanced Mode" width="45%" />
+</p>
+
+
+
+
